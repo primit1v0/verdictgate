@@ -38,4 +38,4 @@ AgentGate is not a wallet, fund custodian, token product, autonomous replacement
 
 ## Implementation boundary
 
-The reference package demonstrates the decision contract. Advanced production capabilities are part of the separate Pro edition (Premium is in preparation and not yet available), not features claimed by this Mini package.
+The reference package demonstrates the decision contract. Advanced production capabilities are part of the separate paid Pro and Premium editions, available from the owner, not features claimed by this Mini package.

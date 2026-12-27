@@ -5,7 +5,7 @@ This document describes the public product surface only. Proprietary operating d
 ## Implementation status
 
 - **Implemented in the reference package:** structured requests, deterministic policy evaluation, safety floors, verdicts, reasons, and request fingerprints.
-- **Not in Mini:** advanced production capabilities are in the separate Pro edition; Premium is in preparation and not yet available.
+- **Not in Mini:** advanced production capabilities are in the separate paid Pro and Premium editions, available from the owner.
 
 ```mermaid
 flowchart LR

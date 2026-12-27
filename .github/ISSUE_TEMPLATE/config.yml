@@ -2,7 +2,7 @@ blank_issues_enabled: false
 contact_links:
   - name: Pro / Premium questions
     url: https://github.com/primit1v0
-    about: Pro is arranged privately with the owner; Premium is in preparation and not yet available, register interest privately. Please do not post paid-edition details or license-bypass requests in public issues.
+    about: Pro and Premium are arranged privately with the owner; price is quoted by the owner. Please do not post paid-edition details or license-bypass requests in public issues.
   - name: Security reporting
     url: https://github.com/primit1v0/verdictgate/blob/main/SECURITY.md
     about: Do not open a public issue for an exploitable security problem; follow the security policy instead.
