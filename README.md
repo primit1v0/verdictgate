@@ -43,11 +43,23 @@ PYTHONPATH=src python3 -m unittest discover -s tests -v
 
 ## Pro / Premium
 
-Need the powerful edition for real production use? Pro / Premium is
-available separately from the repository owner. Direct-message the
-owner on GitHub (@primit1v0) to ask about the powerful repository,
-pricing, and access. Payment and delivery are arranged directly with
-the owner; the Pro / Premium code is not in this Mini repository.
+Mini shows the idea. Pro is the paid edition for teams that run AI
+agents in real work and need stronger control, memory, and confidence
+before consequential action. Premium is a further edition in
+preparation; it is not yet available.
+
+| Edition | For | What you get |
+|---|---|---|
+| **Mini** (this repo, free, MIT) | Learning and trying the idea | A clear verdict on one request, with evidence and human approval |
+| **Pro** (paid, separate repo) | Teams that need records they can trust | Everything in Mini, plus a memory of past decisions and protection against repeated mistakes |
+| **Premium** (paid, separate repo, in preparation, not yet available) | Production use at scale | Planned: everything in Pro, plus stronger enforcement when agents act in live systems |
+
+Details of the paid editions are shared privately with buyers, not in
+this public repository. To ask about Pro pricing and access, or to
+register interest in Premium, contact the owner through GitHub
+(@primit1v0). Payment and delivery for available editions are
+arranged directly with the owner; Premium is not yet available for
+purchase or delivery.
 
 ## Documentation
 
