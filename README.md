@@ -56,21 +56,24 @@ PYTHONPATH=src python3 -m unittest discover -s tests -v
 
 Mini shows the idea. Pro is the paid edition for teams that run AI
 agents in real work and need stronger control, memory, and confidence
-before consequential action. Premium is a further edition in
-preparation; it is not yet available.
+before consequential action. Premium is the full production edition, available now directly from
+the owner. It is in early production: available and running, and
+actively debugged and refined with buyer feedback. Expect iteration;
+feedback from buyers is welcome privately with the owner.
 
 | Edition | For | What you get |
 |---|---|---|
 | **Mini** (this repo, free, MIT) | Learning and trying the idea | A clear verdict on one request, with evidence and human approval |
 | **Pro** (paid, separate repo) | Teams that need records they can trust | Everything in Mini, plus a memory of past decisions and protection against repeated mistakes |
-| **Premium** (paid, separate repo, in preparation, not yet available) | Production use at scale | Planned: everything in Pro, plus stronger enforcement when agents act in live systems |
+| **Premium** (paid, separate delivery, available now) | Production use at scale | Everything in Pro, plus the complete production edition; details shared privately with buyers |
 
-Details of the paid editions are shared privately with buyers, not in
-this public repository. To ask about Pro pricing and access, or to
-register interest in Premium, contact the owner through GitHub
-(@primit1v0). Payment and delivery for available editions are
-arranged directly with the owner; Premium is not yet available for
-purchase or delivery.
+The paid editions are designed to sit alongside agentic frameworks in
+general; discuss your stack and integration fit with the owner before
+purchase so expectations are clear. Details of the paid editions are
+shared privately with buyers, not in this public repository. To ask about Pro or Premium pricing and
+access, contact the owner through GitHub (@primit1v0). Price is quoted
+by the owner per buyer; payment and delivery are arranged directly
+with the owner.
 
 ## Contribute
 
