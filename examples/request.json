@@ -1,0 +1,12 @@
+{
+  "action": "deploy.release",
+  "risk": "high",
+  "evidence": [
+    {
+      "source": "ci",
+      "reference": "synthetic-run-123",
+      "verified": true
+    }
+  ],
+  "human_approved": true
+}
