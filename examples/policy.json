@@ -1,0 +1,4 @@
+{
+  "approval_required_for": ["high", "critical"],
+  "verified_evidence_required_for": ["medium", "high", "critical"]
+}
