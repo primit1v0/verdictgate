@@ -1,8 +1,13 @@
-# AgentGate Mini
+# VerdictGate Mini
+
+[![CI](https://github.com/primit1v0/verdictgate/actions/workflows/ci.yml/badge.svg)](https://github.com/primit1v0/verdictgate/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Contributions welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
 **A small decision gate for AI agents, before consequential action.**
 
-AgentGate Mini is the free public edition. It demonstrates a simple
+VerdictGate Mini is the free public edition of AgentGate (the Python
+package is named `agentgate`). It demonstrates a simple
 decision contract: a request is reviewed against policy, evidence, and
 human approval, and returns a clear verdict.
 
@@ -35,6 +40,12 @@ decision = evaluate(request, Policy())
 print(decision.verdict)  # PASS
 ```
 
+From a source checkout, run examples and tests with `PYTHONPATH=src`:
+
+```bash
+PYTHONPATH=src python3 -c "from agentgate import evaluate; print(evaluate)"
+```
+
 Run the tests:
 
 ```bash
@@ -60,6 +71,22 @@ register interest in Premium, contact the owner through GitHub
 (@primit1v0). Payment and delivery for available editions are
 arranged directly with the owner; Premium is not yet available for
 purchase or delivery.
+
+## Contribute
+
+Mini is open for contributions. Anyone may open an
+[issue](https://github.com/primit1v0/verdictgate/issues) — bug reports,
+feature requests, and early ideas are all welcome — or send a pull
+request. User ideas are development material for Mini and for related
+AgentGate work.
+
+Contributions are licensed under this repository's MIT license
+(inbound = outbound), so the owner may use them, with attribution as the
+license requires, to develop this project and related products.
+Contributing does not grant rights to the paid Pro/Premium editions.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for how to start, the
+[proposed labels](docs/LABELS.md), and the
+[code of conduct](CODE_OF_CONDUCT.md).
 
 ## Documentation
 

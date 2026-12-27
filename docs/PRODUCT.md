@@ -2,7 +2,7 @@
 
 ## One sentence
 
-AgentGate Mini helps solo builders review AI agent requests against policy, evidence, and human approval before consequential action.
+VerdictGate Mini helps solo builders review AI agent requests against policy, evidence, and human approval before consequential action.
 
 ## Users
 
@@ -38,4 +38,4 @@ AgentGate is not a wallet, fund custodian, token product, autonomous replacement
 
 ## Implementation boundary
 
-The reference package demonstrates the decision contract. Advanced production capabilities are part of the separate Pro / Premium edition, not features claimed by this Mini package.
+The reference package demonstrates the decision contract. Advanced production capabilities are part of the separate Pro edition (Premium is in preparation and not yet available), not features claimed by this Mini package.

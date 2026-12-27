@@ -1,4 +1,4 @@
-"""AgentGate Mini reference decision interface."""
+"""VerdictGate Mini reference decision interface."""
 
 from .core import ActionRequest, Decision, Evidence, Policy, Verdict, evaluate
 
