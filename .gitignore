@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+dist/
+build/
+*.egg-info/
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+.mypy_cache/
+.ruff_cache/
+*.p12
+id_rsa*
+id_ed25519*
